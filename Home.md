@@ -12,7 +12,7 @@ The following types of GitLab links are supported:
 * Releases
 * Files
 
-If the Confluence user has no permission to access the GitLab resources or the [plugin's requirements](#requirements) are not met then simple GitLab links are renndered:
+If the Confluence user has no permission to access the GitLab resources or the [plugin's requirements](#requirements) are not met then simple GitLab links are rendered instead:
 
 ![Simple GitLab Links](images/GitLab-Links-Simple.png)
 
