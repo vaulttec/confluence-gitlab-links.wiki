@@ -12,6 +12,11 @@ The following types of GitLab links are supported:
 * Releases
 * Files
 
+If the Confluence user has no permission to access the GitLab resources or the [plugin's requirements](#requirements) are not met then simple GitLab links are renndered:
+
+![Simple GitLab Links](images/GitLab-Links-Simple.png)
+
+
 ## Requirements
 
 The plugin uses the username of the currently authenticated Confluence user to access GitLab's REST API in [sudo mode](https://docs.gitlab.com/ee/api/README.html#sudo). So for rendering GitLab links with additional data provided by the GitLab server the following requirements need to be met:
